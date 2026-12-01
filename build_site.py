@@ -617,7 +617,7 @@ def build_pages():
     <h2 style="margin-top: 2.2rem;">Choose a Story</h2>
     <div class="cards">
       <a class="card" href="mars.html">
-        <img class="card-img" src="../assets/img/retrogradni_smycky.png" alt="Retrograde loops of Mars">
+        <img class="card-img" src="../assets/img/preclik_poster_en.png" alt="Retrograde loops of Mars">
         <div class="card-body">
           <div class="card-tag">Story 1 · 10 min read + video</div>
           <h3>How Kepler Conquered Mars</h3>
@@ -627,7 +627,7 @@ def build_pages():
       </a>
 
       <a class="card" href="hudba.html">
-        <img class="card-img" src="../assets/img/hudba_intervaly.png" alt="Music of the Spheres">
+        <img class="card-img" src="../assets/img/hudba_intervaly_en.png" alt="Music of the Spheres">
         <div class="card-body">
           <div class="card-tag">Story 2 · 10 min + listening quiz</div>
           <h3>When Planets Sing Out of Tune</h3>
@@ -637,7 +637,7 @@ def build_pages():
       </a>
 
       <a class="card" href="mesic.html">
-        <img class="card-img" src="../assets/img/komora_otvory.png" alt="Eclipse in a pinhole camera">
+        <img class="card-img" src="../assets/img/komora_otvory_en.png" alt="Eclipse in a pinhole camera">
         <div class="card-body">
           <div class="card-tag">Story 3 · 6 min read</div>
           <h3>Why the Moon “Shrinks” in a Pinhole Camera</h3>
@@ -776,14 +776,14 @@ def build_pages():
     <p>Kepler first tried to save the circle. He shifted the Sun off-center and added an <strong>equant</strong> — a point from which the planet appears to cruise at steady speed. His “vicarious hypothesis” matched all twelve of Tycho’s Mars oppositions to better than 2 arcminutes!</p>
 
     <figure>
-      <img src="../assets/img/geometrie_zastupna_hypoteza.png" alt="Geometry of the vicarious hypothesis">
+      <img src="../assets/img/geometrie_zastupna_hypoteza_en.png" alt="Geometry of the vicarious hypothesis">
       <figcaption>An off-center circle with an equant (eccentricities exaggerated for clarity). It nailed Mars’s directions at opposition, yet failed when tested on distances.</figcaption>
     </figure>
 
     <p>Then Kepler did what defines honest science: he <strong>tested the model on a different observable</strong> than the one used to fit it. Mars’s height above or below the ecliptic betrayed that the model’s distances were wrong. Once Kepler fixed the distances (“bisected eccentricity”), Mars’s directions in between drifted off by <strong>8 arcminutes</strong>.</p>
 
     <figure>
-      <img src="../assets/img/mars_8min_srovnani.png" alt="The 8 arcminute discrepancy">
+      <img src="../assets/img/mars_8min_srovnani_en.png" alt="The 8 arcminute discrepancy">
       <figcaption>Why the circle died: the vicarious hypothesis (red) stays within 2.5′ in longitude but gets distances wrong. The distance-correct circle (blue) misses by 8–9 arcminutes — more than four times Tycho’s measurement error.</figcaption>
     </figure>
 
@@ -956,7 +956,7 @@ def build_pages():
     <p>Along an ellipse, a planet speeds up near the Sun (perihelion) and slows down far away (aphelion). Kepler mapped the ratio of its fastest and slowest angular speeds onto a <strong>musical interval</strong>. The more stretched the orbit, the wider the melody. Earth’s orbit is nearly circular — so to Kepler, Earth sang only a mournful semitone: <strong>mi–fa–mi</strong> (<em>miseria et fames</em>, misery and famine).</p>
 
     <figure>
-      <img src="../assets/img/hudba_intervaly.png" alt="Planetary musical intervals according to Kepler">
+      <img src="../assets/img/hudba_intervaly_en.png" alt="Planetary musical intervals according to Kepler">
       <figcaption>Actual planetary speed ratios compared with Kepler’s pure musical intervals (1619). Earth and Saturn land remarkably close, while Mars and Mercury drift noticeably off-key.</figcaption>
     </figure>
 
@@ -989,7 +989,7 @@ def build_pages():
 
     <h2>2. Earth sings mi–fa–mi</h2>
     <figure>
-      <img src="../assets/img/zeme_mifa.png" alt="Earth sings mi-fa-mi">
+      <img src="../assets/img/zeme_mifa_en.png" alt="Earth sings mi-fa-mi">
       <figcaption>Comparing a pure musical semitone (<em>mi–fa</em>) against Earth’s orbital pitch curve.</figcaption>
     </figure>
     <div class="audio-card" style="max-width: 420px;">
@@ -1019,7 +1019,7 @@ def build_pages():
     </div>
 
     <figure>
-      <img src="../assets/img/hudba_statistika.png" alt="Statistical test of 100,000 random solar systems">
+      <img src="../assets/img/hudba_statistika_en.png" alt="Statistical test of 100,000 random solar systems">
       <figcaption>Statistical verdict: where our Solar System sits among 100,000 random systems. Not unusual enough to be a physical law.</figcaption>
     </figure>
 
@@ -1027,7 +1027,7 @@ def build_pages():
     <p>Yet Kepler’s quest wasn’t wasted — buried inside <em>Harmonices Mundi</em> he discovered his <strong>Third Law</strong>. And modern astronomy did eventually find genuine musical ratios in space: <strong>orbital resonances</strong>. When moons or exoplanets rhythmically tug on one another, their orbital periods lock into crisp whole-number ratios!</p>
 
     <figure>
-      <img src="../assets/img/hudba_rezonance.png" alt="Orbital resonances — the real cosmic symphony">
+      <img src="../assets/img/hudba_rezonance_en.png" alt="Orbital resonances — the real cosmic symphony">
       <figcaption>True musical ratios in nature: Jupiter’s Galilean moons (Io : Europa : Ganymede = 4 : 2 : 1, two pure octaves) and the seven-planet TRAPPIST-1 resonant chain.</figcaption>
     </figure>
 
@@ -1135,7 +1135,7 @@ def build_pages():
     <p>A real aperture cannot be an infinitesimal point, or almost no light gets through. What happens to the projected partial eclipse as we widen the hole from 1 mm to 5, 10, and 20 mm?</p>
 
     <figure>
-      <img src="../assets/img/komora_otvory.png" alt="Partial solar eclipse through 1, 5, 10, and 20 mm pinholes">
+      <img src="../assets/img/komora_otvory_en.png" alt="Partial solar eclipse through 1, 5, 10, and 20 mm pinholes">
       <figcaption>Simulated partial solar eclipse through 1 mm, 5 mm, 10 mm, and 20 mm apertures (screen 10 m away). Notice how the bright solar disk swells outward while the dark lunar bite shrinks inward.</figcaption>
     </figure>
 
@@ -1153,7 +1153,7 @@ def build_pages():
     <p>Measuring on the screen with dividers, an astronomer naturally places the point where <strong>light first begins</strong> (for the Sun) and where <strong>full darkness begins</strong> (for the Moon). Look at the brightness cross-section across the center:</p>
 
     <figure>
-      <img src="../assets/img/komora_profil.png" alt="Brightness profile of Sun and Moon in a pinhole camera">
+      <img src="../assets/img/komora_profil_en.png" alt="Brightness profile of Sun and Moon in a pinhole camera">
       <figcaption>Brightness profile for a 10 mm aperture: both bodies are truly 87.3 mm wide. Measuring the outer edge of the penumbra yields 95.8 mm for the Sun and only 78.6 mm for the Moon — a ratio of 0.82!</figcaption>
     </figure>
 
@@ -1161,7 +1161,7 @@ def build_pages():
     <p>Kepler showed that an aperture just <strong>11 mm</strong> wide in a 10-meter chamber drops the apparent Moon-to-Sun ratio to <strong>0.80</strong> — the exact “one-fifth” discrepancy that had puzzled Tycho Brahe.</p>
 
     <figure>
-      <img src="../assets/img/komora_petina.png" alt="Apparent Moon-to-Sun diameter ratio vs aperture size">
+      <img src="../assets/img/komora_petina_en.png" alt="Apparent Moon-to-Sun diameter ratio vs aperture size">
       <figcaption>The wider the pinhole, the more the Moon appears to “shrink.” Kepler’s simple rule — subtract the aperture radius from the Sun and add it to the Moon — solved the century-old mystery at a stroke.</figcaption>
     </figure>
 
@@ -1270,7 +1270,7 @@ def build_pages():
     </ul>
 
     <figure>
-      <img src="../assets/img/valdstejn_cas.png" alt="Which exact hour did Kepler compute — DE440 verification">
+      <img src="../assets/img/valdstejn_cas_en.png" alt="Which exact hour did Kepler compute — DE440 verification">
       <figcaption>Matching Kepler’s sky axes against DE440: both rounded axes agree around 4:20–4:21 PM, clearly away from the stated 4:30 PM.</figcaption>
     </figure>
 
@@ -1279,7 +1279,7 @@ def build_pages():
     <p>Kepler recalculated the chart and shifted the birth time to <strong>4:36½ PM</strong>. A quick check of the arc Kepler cites (69° 08′ × 4 minutes of time per degree) gives <strong>4 h 36 min 32 s</strong> — his period arithmetic checks out to within two seconds!</p>
 
     <figure>
-      <img src="../assets/img/valdstejn_tri_schemata.png" alt="Three horoscope charts side by side: 1608, 1625, DE440">
+      <img src="../assets/img/valdstejn_tri_schemata_en.png" alt="Three horoscope charts side by side: 1608, 1625, DE440">
       <figcaption>Three versions side by side: Kepler 1608 (left), his 1625 revision (center), and modern DE440 for the stated 4:30 PM (right).</figcaption>
     </figure>
 
