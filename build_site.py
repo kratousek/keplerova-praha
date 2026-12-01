@@ -541,10 +541,10 @@ def build_pages():
 
   <main class="container">
     <figure style="margin-top: 0;">
-      <video controls preload="metadata" poster="assets/img/retrogradni_smycky.png">
+      <video controls preload="metadata" poster="assets/img/preclik_poster_cs.png">
         <source src="assets/video/preclik_marsu_1580_1596.mp4" type="video/mp4">
       </video>
-      <figcaption><strong>30sekundová ochutnávka:</strong> Proč Mars na obloze občas zastaví a začne couvat? Vlevo vidíte zdánlivý „preclík“ na nebi, vpravo skutečný závod Země a Marsu kolem Slunce (1580–1596).</figcaption>
+      <figcaption><strong>30sekundová ochutnávka:</strong> Proč Mars na obloze občas zastaví a začne couvat? <strong>Vlevo</strong> se Země a Mars předbíhají kolem Slunce, <strong>vpravo</strong> tatáž šipka pohledu vykresluje Keplerův „preclík“ se zpětnými smyčkami (1580–1596).</figcaption>
     </figure>
 
     <h2 style="margin-top: 2.2rem;">Vyberte si příběh</h2>
@@ -608,10 +608,10 @@ def build_pages():
 
   <main class="container">
     <figure style="margin-top: 0;">
-      <video controls preload="metadata" poster="../assets/img/retrogradni_smycky.png">
-        <source src="../assets/video/preclik_marsu_1580_1596.mp4" type="video/mp4">
+      <video controls preload="metadata" poster="../assets/img/preclik_poster_en.png">
+        <source src="../assets/video/preclik_marsu_1580_1596_en.mp4" type="video/mp4">
       </video>
-      <figcaption><strong>30-second preview:</strong> Why does Mars occasionally pause and drift backwards across the stars? On the left is its apparent “pretzel” loop in the sky; on the right is the real race between Earth and Mars around the Sun (1580–1596).</figcaption>
+      <figcaption><strong>30-second preview:</strong> Why does Mars occasionally pause and drift backwards across the stars? On the <strong>left</strong>, Earth overtakes Mars around the Sun; on the <strong>right</strong>, the exact same line of sight draws Kepler’s famous “pretzel” with retrograde loops (1580–1596).</figcaption>
     </figure>
 
     <h2 style="margin-top: 2.2rem;">Choose a Story</h2>
@@ -682,10 +682,10 @@ def build_pages():
     <p>Mars se mezi hvězdami posouvá z noci na noc na východ, ale zhruba každé dva roky zpomalí, zastaví se, několik týdnů couvá a pak se zase rozjede dopředu. Nakreslí tak na nebi proslulou <strong>retrográdní smyčku</strong>. Z pohledu ze Země to vypadá záhadně — ale stačí se podívat shora na závod dvou běžců na oválu: když rychlejší Země na vnitřní dráze předbíhá pomalejší Mars, zdá se nám na chvíli, že Mars couvá.</p>
 
     <figure>
-      <video controls preload="metadata" poster="assets/img/retrogradni_smycky.png">
+      <video controls preload="metadata" poster="assets/img/preclik_poster_cs.png">
         <source src="assets/video/preclik_marsu_1580_1596.mp4" type="video/mp4">
       </video>
-      <figcaption>Dva pohledy na tentýž pohyb Marsu v letech 1580–1596: vlevo zdánlivé smyčky na obloze, vpravo skutečné oběhy Země a Marsu kolem Slunce.</figcaption>
+      <figcaption>Dva pohledy na tentýž pohyb Marsu v letech 1580–1596: <strong>vlevo</strong> skutečné oběhy Země a Marsu kolem Slunce, <strong>vpravo</strong> stejná šipka pohledu kreslí Keplerův geocentrický preclík se zpětnými smyčkami.</figcaption>
     </figure>
 
     <h2>2. Tychonův poklad: přesnost bez dalekohledu</h2>
@@ -758,10 +758,10 @@ def build_pages():
     <p>Night after night, Mars drifts eastward against the stars — until roughly every two years it slows down, halts, drifts backwards for weeks, and then resumes its forward march, tracing a <strong>retrograde loop</strong>. From Earth it looks mysterious, yet from above it is simply a race on an oval track: as faster inner Earth overtakes slower outer Mars, Mars briefly appears to move backwards.</p>
 
     <figure>
-      <video controls preload="metadata" poster="../assets/img/retrogradni_smycky.png">
-        <source src="../assets/video/preclik_marsu_1580_1596.mp4" type="video/mp4">
+      <video controls preload="metadata" poster="../assets/img/preclik_poster_en.png">
+        <source src="../assets/video/preclik_marsu_1580_1596_en.mp4" type="video/mp4">
       </video>
-      <figcaption>Two views of the exact same motion (1580–1596): apparent retrograde loops on the sky (left) vs. Earth and Mars orbiting the Sun in space (right).</figcaption>
+      <figcaption>Two views of the exact same motion (1580–1596): Earth and Mars orbiting the Sun (<strong>left</strong>), while the same line of sight traces Kepler’s geocentric pretzel with retrograde loops (<strong>right</strong>).</figcaption>
     </figure>
 
     <h2>2. Tycho’s treasure: precision before the telescope</h2>
@@ -1044,7 +1044,7 @@ def build_pages():
 
     <figure>
       <video controls preload="metadata">
-        <source src="../assets/video/rezonance_2_1_librace.mp4" type="video/mp4">
+        <source src="../assets/video/rezonance_2_1_librace_en.mp4" type="video/mp4">
       </video>
       <figcaption>Animation of a 2 : 1 orbital resonance — a gravitational metronome keeping worlds in lockstep for billions of years.</figcaption>
     </figure>
