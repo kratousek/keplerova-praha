@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Why the Moon Shrinks in a Pinhole Camera — Kepler’s Prague</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Kepler’s <span>Prague</span></a>
+      <nav class="menu">
+        <a href="index.html" class="">Home</a>
+<a href="mars.html" class="">1. Mars</a>
+<a href="hudba.html" class="">2. Music</a>
+<a href="mesic.html" class="active">3. Pinhole Moon</a>
+<a href="valdstejn.html" class="">4. Wallenstein</a>
+<a href="slovnicek.html" class="">Glossary</a>
+        <a class="lang-switch" href="../mesic.html" title="Switch language">CZ</a>
+      </nav>
+    </div>
+  </header>
+  <div class="draft-banner">Preview edition for general readers — no programming required, backed by real historical data, video, and audio.</div>
+  
+  <main class="article">
+    <div class="meta-line">Story 3 · Kepler’s Optics (Prague, 1604) · ~6 min read</div>
+    <h1>Why the Moon “Shrinks” in a Pinhole Camera</h1>
+
+    <div class="callout">
+      <strong class="title">The core question</strong>
+      Sixteenth-century astronomers safely measured solar eclipses with a pinhole camera (<em>camera obscura</em>). Yet they kept hitting the same baffling result: during an eclipse, the Moon looked about <strong>one-fifth smaller</strong> than at full moon. Tycho Brahe even suspected the Moon physically shrank!
+    </div>
+
+    <h2>1. A puzzle for the eye and dividers</h2>
+    <p>Picture a darkened room with a small round aperture in the wall and a projection screen 10 meters behind it. Because the Sun and Moon have nearly the same angular size on the sky (~0.5°), an idealized pinpoint hole would project both as disks <strong>87.3 mm</strong> wide.</p>
+    <p>A real aperture cannot be an infinitesimal point, or almost no light gets through. What happens to the projected partial eclipse as we widen the hole from 1 mm to 5, 10, and 20 mm?</p>
+
+    <figure>
+      <img src="../assets/img/komora_otvory.png" alt="Partial solar eclipse through 1, 5, 10, and 20 mm pinholes">
+      <figcaption>Simulated partial solar eclipse through 1 mm, 5 mm, 10 mm, and 20 mm apertures (screen 10 m away). Notice how the bright solar disk swells outward while the dark lunar bite shrinks inward.</figcaption>
+    </figure>
+
+    <div class="quiz-box">
+      <h3>🤔 Guess before reading the answer</h3>
+      <p>Why does a wider pinhole make the bright Sun look <strong>larger</strong> on the screen, yet make the dark Moon silhouetted against it look <strong>smaller</strong>?</p>
+      <details>
+        <summary>Reveal Kepler’s 1604 solution</summary>
+        <p>Every point on the glowing Sun projects a tiny disk the size of the pinhole (mathematically, a <strong>convolution</strong>). Along the Sun’s outer rim, light bleeds <strong>outward</strong> by one pinhole radius on every side — making the Sun look wider by a full pinhole diameter.</p>
+        <p>Along the dark Moon’s rim, however, sunlight bleeds <strong>inward into the shadow</strong> — shrinking the dark lunar core by a full pinhole diameter!</p>
+      </details>
+    </div>
+
+    <h2>2. Where the observer places the compass tip</h2>
+    <p>Measuring on the screen with dividers, an astronomer naturally places the point where <strong>light first begins</strong> (for the Sun) and where <strong>full darkness begins</strong> (for the Moon). Look at the brightness cross-section across the center:</p>
+
+    <figure>
+      <img src="../assets/img/komora_profil.png" alt="Brightness profile of Sun and Moon in a pinhole camera">
+      <figcaption>Brightness profile for a 10 mm aperture: both bodies are truly 87.3 mm wide. Measuring the outer edge of the penumbra yields 95.8 mm for the Sun and only 78.6 mm for the Moon — a ratio of 0.82!</figcaption>
+    </figure>
+
+    <h2>3. Where Tycho’s “one-fifth” came from</h2>
+    <p>Kepler showed that an aperture just <strong>11 mm</strong> wide in a 10-meter chamber drops the apparent Moon-to-Sun ratio to <strong>0.80</strong> — the exact “one-fifth” discrepancy that had puzzled Tycho Brahe.</p>
+
+    <figure>
+      <img src="../assets/img/komora_petina.png" alt="Apparent Moon-to-Sun diameter ratio vs aperture size">
+      <figcaption>The wider the pinhole, the more the Moon appears to “shrink.” Kepler’s simple rule — subtract the aperture radius from the Sun and add it to the Moon — solved the century-old mystery at a stroke.</figcaption>
+    </figure>
+
+    <div class="takeaway">
+      <strong>In one sentence:</strong> The Moon never shrank during eclipses — astronomers were measuring a built-in artifact of their own instrument. In 1604 Prague, Kepler proved that to trust our view of the sky, we must first understand how light travels to the screen (and into the eye).
+    </div>
+
+    <div class="pager">
+      <a href="hudba.html">← Previous: When Planets Sing Out of Tune</a>
+      <a href="valdstejn.html">Next: Kepler’s Horoscope for Wallenstein →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div style="max-width: 780px; margin: 0 auto;">Selected stories from the interactive astronomy course <em>Kepler &amp; Tycho / Astronomia Nova / Optics</em>. All charts, sounds, and animations are computed from historical records and JPL DE440 ephemerides.</div>
+  </footer>
+</body>
+</html>
